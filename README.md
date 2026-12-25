@@ -1,29 +1,28 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <!-- Palette: Cyan #00E5FF • Violet #7C4DFF • Pink #FF4DA6 • Canvas #0D1117 • Border #30363D -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=240&section=header&text=Sudheer%20Yadav&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cloud%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=240&section=header&text=Shivam%20Tripathi&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cloud%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/sudheerxdev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=820&lines=Hello+World!+%F0%9F%91%8B;I'm+Sudheer+Yadav;Full+Stack+Developer+%F0%9F%92%BB;AI+%26+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;DSA+%7C+Backend+%7C+System+Design+%F0%9F%9A%80;Turning+coffee+into+clean+code+%E2%98%95" alt="Typing SVG" />
+  <a href="https://github.com/tripathishivam1411">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=820&lines=Hello+World!+%F0%9F%91%8B;I'm+Shivam+Tripathi;Full+Stack+Developer+%F0%9F%92%BB;AI+%26+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;DSA+%7C+Backend+%7C+System+Design+%F0%9F%9A%80;Turning+coffee+into+clean+code+%E2%98%95" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sudheerxdev&label=Profile%20Views&color=7C4DFF&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/sudheerxdev?style=for-the-badge&logo=github&color=00E5FF&labelColor=0D1117" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/sudheerxdev?style=for-the-badge&logo=github&color=FF4DA6&labelColor=0D1117" alt="Stars" />
-  <img src="https://img.shields.io/github/commit-activity/y/sudheerxdev?style=for-the-badge&logo=git&color=7C4DFF&labelColor=0D1117&label=Commits" alt="Commits" />
+  <img src="https://komarev.com/ghpvc/?username=tripathishivam1411&label=Profile%20Views&color=7C4DFF&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/tripathishivam1411?style=for-the-badge&logo=github&color=00E5FF&labelColor=0D1117" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/tripathishivam1411?style=for-the-badge&logo=github&color=FF4DA6&labelColor=0D1117" alt="Stars" />
+  <img src="https://img.shields.io/github/commit-activity/y/tripathishivam1411?style=for-the-badge&logo=git&color=7C4DFF&labelColor=0D1117&label=Commits" alt="Commits" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sudheercodec/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF&color=0D1117&labelColor=0D1117" /></a>
-  <a href="mailto:sudheer01yadav2005@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
-  <a href="https://github.com/sudheerxdev"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=0D1117" /></a>
-  <a href="https://codeforces.com/profile/Sudheer_yadav01"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=7C4DFF&color=0D1117&labelColor=0D1117" /></a>
-  <a href="https://leetcode.com/u/Sudheeryadav01/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
-
+  <a href="https://www.linkedin.com/in/shivam-tripathi-442096308/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF&color=0D1117&labelColor=0D1117" /></a>
+  <a href="https://shivamtripathi-m9v8.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
+  <a href="https://github.com/tripathishivam1411"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=0D1117" /></a>
+  <a href="https://codeforces.com/profile/tripathishivam1411"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=7C4DFF&color=0D1117&labelColor=0D1117" /></a>
+  <a href="https://leetcode.com/u/shiv_am395/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
 </p>
 
 <p align="center">
@@ -40,7 +39,7 @@
 ## 🔥 About Me
 
 <p align="center">
-  <img src="https://terminal-identity-opal.vercel.app/api?name=Sudheer+Yadav&username=sudheerxdev" width="100%" alt="Terminal Identity Card" />
+  <img src="https://terminal-identity-opal.vercel.app/api?name=Shivam+Tripathi&username=tripathishivam1411" width="100%" alt="Terminal Identity Card" />
 </p>
 
 <table align="center">
@@ -48,7 +47,7 @@
 <td width="58%" valign="top">
 
 ```js
-const sudheer = {
+const shivam = {
   role: "B.Tech CSE Student & Full Stack Developer",
   building: ["AI-powered apps", "Recommendation systems"],
   exploring: ["System Design", "Machine Learning", "Cloud (AWS)"],
@@ -100,29 +99,29 @@ const sudheer = {
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/sudheerxdev/car-game-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudheerxdev&repo=car-game-&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
+  <a href="https://github.com/tripathishivam1411/car-game-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=car-game-&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
   </a>
-  <a href="https://github.com/sudheerxdev/Gaming-Website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudheerxdev&repo=Gaming-Website&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
+  <a href="https://github.com/tripathishivam1411/Gaming-Website">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=Gaming-Website&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/sudheerxdev/DSA-Solutions">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudheerxdev&repo=DSA-Solutions&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
+  <a href="https://github.com/tripathishivam1411/DSA-Solutions">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=DSA-Solutions&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
   </a>
-  <a href="https://github.com/sudheerxdev/project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudheerxdev&repo=project&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
+  <a href="https://github.com/tripathishivam1411/project">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=project&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
   </a>
 </p>
 
 | 🔥 Project | 📝 What it is | 🧰 Stack | 🔗 Links |
 |---|---|---|---|
-| **Apex Rush** | 2D arcade racing game: dodge traffic & chase high scores | `HTML` `CSS` `JS` | [Code](https://github.com/sudheerxdev/car-game-) • [▶ Play](https://sudheerxdev.github.io/car-game-/game.html) |
-| **GameHub** | Full-stack eSports platform: tournaments, auth, leaderboard, dashboard, chat, admin tools | `Full Stack` | [Code](https://github.com/sudheerxdev/Gaming-Website) |
-| **DSA-Solutions** | LeetCode & practice solutions organised by difficulty | `C++` | [Code](https://github.com/sudheerxdev/DSA-Solutions) |
-| **Mi Store** | E-commerce app: product browsing, cart, order tracking, user auth | `Web App` | [Code](https://github.com/sudheerxdev/project) |
-| **Full-Stack Journey** | HTML → CSS → JS → React learning notes & practice | `React` | [Code](https://github.com/sudheerxdev/full-stack-) |
+| **Apex Rush** | 2D arcade racing game: dodge traffic & chase high scores | `HTML` `CSS` `JS` | [Code](https://github.com/tripathishivam1411/car-game-) • [▶ Play](https://tripathishivam1411.github.io/car-game-/game.html) |
+| **GameHub** | Full-stack eSports platform: tournaments, auth, leaderboard, dashboard, chat, admin tools | `Full Stack` | [Code](https://github.com/tripathishivam1411/Gaming-Website) |
+| **DSA-Solutions** | LeetCode & practice solutions organised by difficulty | `C++` | [Code](https://github.com/tripathishivam1411/DSA-Solutions) |
+| **Mi Store** | E-commerce app: product browsing, cart, order tracking, user auth | `Web App` | [Code](https://github.com/tripathishivam1411/project) |
+| **Full-Stack Journey** | HTML → CSS → JS → React learning notes & practice | `React` | [Code](https://github.com/tripathishivam1411/full-stack-) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
 
@@ -158,20 +157,20 @@ flowchart LR
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sudheerxdev&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&ring_color=FF4DA6&border_color=30363D&border_radius=12" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudheerxdev&layout=compact&langs_count=8&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&border_color=30363D&border_radius=12" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tripathishivam1411&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&ring_color=FF4DA6&border_color=30363D&border_radius=12" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tripathishivam1411&layout=compact&langs_count=8&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&border_color=30363D&border_radius=12" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=sudheerxdev&background=0D1117&stroke=30363D&ring=7C4DFF&fire=FF4DA6&currStreakNum=00E5FF&currStreakLabel=B388FF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="GitHub Streak" />
+  <img height="170" src="https://streak-stats.demolab.com?user=tripathishivam1411&background=0D1117&stroke=30363D&ring=7C4DFF&fire=FF4DA6&currStreakNum=00E5FF&currStreakLabel=B388FF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sudheerxdev&bg_color=0D1117&color=C9D1D9&line=7C4DFF&point=00E5FF&area=true&area_color=7C4DFF&hide_border=true" alt="Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tripathishivam1411&bg_color=0D1117&color=C9D1D9&line=7C4DFF&point=00E5FF&area=true&area_color=7C4DFF&hide_border=true" alt="Activity Graph" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=sudheerxdev&theme=custom&colors=0d1117,2e2a5e,5a3fc0,7c4dff,00e5ff&bg=0d1117&border=7c4dff&accent=00e5ff&stats=true" alt="3D Isometric Contributions" />
+  <img width="100%" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=tripathishivam1411&theme=custom&colors=0d1117,2e2a5e,5a3fc0,7c4dff,00e5ff&bg=0d1117&border=7c4dff&accent=00e5ff&stats=true" alt="3D Isometric Contributions" />
 </p>
 
 <details open>
@@ -179,12 +178,12 @@ flowchart LR
 <br>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sudheerxdev&theme=tokyonight" alt="Profile Details" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tripathishivam1411&theme=tokyonight" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sudheerxdev&theme=tokyonight" alt="Repos Per Language" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sudheerxdev&theme=tokyonight" alt="Most Commit Language" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tripathishivam1411&theme=tokyonight" alt="Repos Per Language" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tripathishivam1411&theme=tokyonight" alt="Most Commit Language" />
 </p>
 
 </details>
@@ -206,7 +205,7 @@ flowchart LR
 ## 🔀 Open Source Contributions
 
 <p align="center">
-  <img width="100%" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=sudheerxdev&theme=dark&limit=6" alt="My PR Stats" />
+  <img width="100%" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=tripathishivam1411&theme=dark&limit=6" alt="My PR Stats" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
@@ -214,17 +213,17 @@ flowchart LR
 ## 🧠 Coding Profiles
 
 <p align="center">
-  <a href="https://codeforces.com/profile/Sudheer_yadav01">
-    <img height="180" src="https://codeforces-readme-stats.vercel.app/api/card?username=Sudheer_yadav01&theme=github_dark&show_icons=true&force_username=true" alt="Codeforces Stats" />
+  <a href="https://codeforces.com/profile/tripathishivam1411">
+    <img height="180" src="https://codeforces-readme-stats.vercel.app/api/card?username=tripathishivam1411&theme=github_dark&show_icons=true&force_username=true" alt="Codeforces Stats" />
   </a>
-  <a href="https://www.geeksforgeeks.org/user/sudheeryadav1/">
-    <img height="180" src="https://gfgstatscard.vercel.app/sudheeryadav1" alt="GeeksforGeeks Stats" />
+  <a href="https://www.geeksforgeeks.org/user/tripathishivam1411/">
+    <img height="180" src="https://gfgstatscard.vercel.app/tripathishivam1411" alt="GeeksforGeeks Stats" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/Sudheeryadav01/">
-    <img width="650" src="https://leetcard.jacoblin.cool/Sudheeryadav01?theme=dark&font=Fira_Code&ext=heatmap&border=1&radius=12" alt="LeetCode Stats" />
+  <a href="https://leetcode.com/u/shiv_am395/">
+    <img width="650" src="https://leetcard.jacoblin.cool/shiv_am395?theme=dark&font=Fira_Code&ext=heatmap&border=1&radius=12" alt="LeetCode Stats" />
   </a>
 </p>
 
@@ -239,7 +238,7 @@ flowchart LR
 
 <!-- Snake tab dikhega jab .github/workflows/snake.yml ek baar run ho jaye -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sudheerxdev/sudheerxdev/output/snake-fire.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/tripathishivam1411/tripathishivam1411/output/snake-fire.svg" alt="Contribution Snake" width="100%" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
@@ -248,8 +247,8 @@ flowchart LR
 
 <p align="center">
   <b>Open to collaborations, open-source work & interesting products.</b><br><br>
-  <a href="mailto:sudheer01yadav2005@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-00E5FF?style=for-the-badge&logo=gmail&logoColor=0D1117" /></a>
-  <a href="https://www.linkedin.com/in/sudheercodec/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-7C4DFF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://shivamtripathi-m9v8.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=vercel&logoColor=0D1117" /></a>
+  <a href="https://www.linkedin.com/in/shivam-tripathi-442096308/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-7C4DFF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <p align="center">
@@ -259,5 +258,3 @@ flowchart LR
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=120&section=footer" width="100%" />
 </p>
-# tripathishivam1411
-# tripathishivam1411
