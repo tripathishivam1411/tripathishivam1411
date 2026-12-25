@@ -23,13 +23,15 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Generate coding-card.svg
+      - name: Generate SVG cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_cards.py
 
-      - name: Commit updated SVG
+      - name: Commit updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/coding-card.svg
-          git diff --staged --quiet || git commit -m "chore: update coding-card.svg"
+          git add assets/github-card.svg assets/coding-card.svg
+          git diff --staged --quiet || git commit -m "chore: update dev dashboard cards"
           git push
