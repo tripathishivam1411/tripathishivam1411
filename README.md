@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <!-- Palette: Cyan #00E5FF • Violet #7C4DFF • Pink #FF4DA6 • Canvas #0D1117 • Border #30363D -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=240&section=header&text=Shivam%20Tripathi&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cloud%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=240&section=header&text=Shivam%20Tripathi&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%2B%20Cloud%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <p align="center">
@@ -99,31 +99,28 @@ const shivam = {
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/tripathishivam1411/car-game-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=car-game-&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
+  <a href="https://github.com/tripathishivam1411/repoprompt">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=repoprompt&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
   </a>
-  <a href="https://github.com/tripathishivam1411/Gaming-Website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=Gaming-Website&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
+  <a href="https://github.com/tripathishivam1411/PropEasy">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=PropEasy&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/tripathishivam1411/DSA-Solutions">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=DSA-Solutions&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
+  <a href="https://github.com/tripathishivam1411/PORTFOLIO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=PORTFOLIO&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
   </a>
-  <a href="https://github.com/tripathishivam1411/project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=project&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
+  <a href="https://github.com/tripathishivam1411/DSA_TRACKER">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=DSA_TRACKER&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
   </a>
 </p>
 
 | 🔥 Project | 📝 What it is | 🧰 Stack | 🔗 Links |
 |---|---|---|---|
-| **Apex Rush** | 2D arcade racing game: dodge traffic & chase high scores | `HTML` `CSS` `JS` | [Code](https://github.com/tripathishivam1411/car-game-) • [▶ Play](https://tripathishivam1411.github.io/car-game-/game.html) |
-| **GameHub** | Full-stack eSports platform: tournaments, auth, leaderboard, dashboard, chat, admin tools | `Full Stack` | [Code](https://github.com/tripathishivam1411/Gaming-Website) |
-| **DSA-Solutions** | LeetCode & practice solutions organised by difficulty | `C++` | [Code](https://github.com/tripathishivam1411/DSA-Solutions) |
-| **Mi Store** | E-commerce app: product browsing, cart, order tracking, user auth | `Web App` | [Code](https://github.com/tripathishivam1411/project) |
-| **Full-Stack Journey** | HTML → CSS → JS → React learning notes & practice | `React` | [Code](https://github.com/tripathishivam1411/full-stack-) |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+| **repoprompt** | Converts a folder or GitHub repo into `.txt` or `.md` files | `JavaScript` | [Code](https://github.com/tripathishivam1411/repoprompt) |
+| **PropEasy** | Real estate / property web application | `JavaScript` | [Code](https://github.com/tripathishivam1411/PropEasy) |
+| **PORTFOLIO** | Responsive VS Code-inspired developer portfolio | `HTML` `CSS` `JS` | [Code](https://github.com/tripathishivam1411/PORTFOLIO) • [🌐 Live](https://shivamtripathi-m9v8.vercel.app/) |
+| **DSA_TRACKER** | Track DSA progress and coding practice | `HTML` `JS` | [Code](https://github.com/tripathishivam1411/DSA_TRACKER) |
 
 ## 🗺️ My Learning Roadmap
 
@@ -167,6 +164,10 @@ flowchart LR
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tripathishivam1411&bg_color=0D1117&color=C9D1D9&line=7C4DFF&point=00E5FF&area=true&area_color=7C4DFF&hide_border=true" alt="Activity Graph" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tripathishivam1411&theme=tokyonight" alt="Activity Graph" />
 </p>
 
 <p align="center">
