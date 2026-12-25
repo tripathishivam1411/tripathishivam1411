@@ -1,67 +1,128 @@
-<svg width="840" height="260" viewBox="0 0 840 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="275" viewBox="0 0 840 275" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    @keyframes growX {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    .live-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    .bar-anim {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: growX 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+  </style>
+
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00E5FF"/>
       <stop offset="50%" stop-color="#7C4DFF"/>
       <stop offset="100%" stop-color="#FF4DA6"/>
     </linearGradient>
-    <linearGradient id="textGrad" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="textGrad" x1="0" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00E5FF"/>
       <stop offset="50%" stop-color="#7C4DFF"/>
       <stop offset="100%" stop-color="#FF4DA6"/>
     </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 230) rotate(45) scale(240)">
+      <stop offset="0%" stop-color="#7C4DFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7C4DFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 50) rotate(45) scale(240)">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.35"/>
+    </pattern>
     <clipPath id="cardClip">
-      <rect width="840" height="260" rx="12"/>
+      <rect width="840" height="275" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect width="840" height="260" rx="12" fill="#0D1117"/>
+    <rect width="840" height="275" fill="#0D1117"/>
+    <rect width="840" height="275" fill="url(#dotGrid)"/>
+    <rect width="840" height="275" fill="url(#glowLeft)"/>
+    <rect width="840" height="275" fill="url(#glowRight)"/>
     <rect width="840" height="4" fill="url(#accent)"/>
   </g>
-  <rect x="0.5" y="0.5" width="839" height="259" rx="11.5" stroke="#30363D"/>
+  <rect x="0.75" y="0.75" width="838.5" height="273.5" rx="13.25" stroke="#30363D" stroke-width="1.5"/>
 
-  <!-- Divider -->
-  <line x1="420" y1="28" x2="420" y2="232" stroke="#21262D" stroke-width="1.5"/>
+  <!-- Live Pill -->
+  <rect x="742" y="24" width="64" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+  <circle class="live-dot" cx="755" cy="35" r="3.5" fill="#3FB950"/>
+  <text x="764" y="39" fill="#C9D1D9" font-family="Fira Code, monospace" font-size="10.5" font-weight="600">LIVE</text>
+
+  <!-- Vertical Divider -->
+  <line x1="428" y1="30" x2="428" y2="245" stroke="#21262D" stroke-width="1.5"/>
 
   <!-- LEFT: LeetCode -->
-  <text x="32" y="46" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700">LeetCode</text>
-  <text x="32" y="66" fill="#8B949E" font-family="Fira Code, monospace" font-size="13">@shiv_am395</text>
+  <text x="32" y="46" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="800">LeetCode</text>
+  <text x="32" y="66" fill="#00E5FF" font-family="Fira Code, monospace" font-size="12.5">@shiv_am395</text>
 
-  <text x="32" y="122" fill="url(#textGrad)" font-family="Segoe UI, Ubuntu, sans-serif" font-size="48" font-weight="800">384</text>
-  <text x="32" y="144" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">problems solved</text>
+  <!-- LeetCode Rank Pill -->
+  <rect x="258" y="24" width="136" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
+  <text x="326" y="40" fill="#C9D1D9" font-family="Fira Code, monospace" font-size="11" text-anchor="middle">Rank #362.5K</text>
+
+  <!-- Big Total + Donut Chart -->
+  <text x="32" y="124" fill="url(#textGrad)" font-family="Segoe UI, Ubuntu, sans-serif" font-size="48" font-weight="800">384</text>
+  <text x="32" y="146" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">problems solved</text>
+
+  <!-- Donut Ring -->
+  <g transform="translate(342, 114) rotate(-90)">
+    <circle cx="0" cy="0" r="38" stroke="#21262D" stroke-width="9" fill="none"/>
+    <circle cx="0" cy="0" r="38" stroke="#00E5FF" stroke-width="9" fill="none" stroke-dasharray="129.95 238.76" stroke-dashoffset="0"/>
+    <circle cx="0" cy="0" r="38" stroke="#7C4DFF" stroke-width="9" fill="none" stroke-dasharray="88.91 238.76" stroke-dashoffset="-129.95"/>
+    <circle cx="0" cy="0" r="38" stroke="#FF4DA6" stroke-width="9" fill="none" stroke-dasharray="19.90 238.76" stroke-dashoffset="-218.86"/>
+  </g>
+  <text x="342" y="119" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="13" font-weight="700" text-anchor="middle">DSA</text>
 
   <!-- Easy -->
-  <text x="32" y="182" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Easy</text>
-  <rect x="100" y="173" width="240" height="8" rx="4" fill="#21262D"/>
-  <rect x="100" y="173" width="240" height="8" rx="4" fill="#00E5FF"/>
-  <text x="358" y="182" fill="#C9D1D9" font-family="Fira Code, monospace" font-size="13">209</text>
+  <text x="32" y="188" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Easy</text>
+  <rect x="104" y="179" width="210" height="8" rx="4" fill="#21262D"/>
+  <rect class="bar-anim" x="104" y="179" width="210" height="8" rx="4" fill="#00E5FF"/>
+  <text x="392" y="188" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">209</text>
 
   <!-- Medium -->
-  <text x="32" y="208" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Medium</text>
-  <rect x="100" y="199" width="240" height="8" rx="4" fill="#21262D"/>
-  <rect x="100" y="199" width="164" height="8" rx="4" fill="#7C4DFF"/>
-  <text x="358" y="208" fill="#C9D1D9" font-family="Fira Code, monospace" font-size="13">143</text>
+  <text x="32" y="214" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Medium</text>
+  <rect x="104" y="205" width="210" height="8" rx="4" fill="#21262D"/>
+  <rect class="bar-anim" x="104" y="205" width="143" height="8" rx="4" fill="#7C4DFF"/>
+  <text x="392" y="214" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">143</text>
 
   <!-- Hard -->
-  <text x="32" y="234" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Hard</text>
-  <rect x="100" y="225" width="240" height="8" rx="4" fill="#21262D"/>
-  <rect x="100" y="225" width="36" height="8" rx="4" fill="#FF4DA6"/>
-  <text x="358" y="234" fill="#C9D1D9" font-family="Fira Code, monospace" font-size="13">32</text>
+  <text x="32" y="240" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Hard</text>
+  <rect x="104" y="231" width="210" height="8" rx="4" fill="#21262D"/>
+  <rect class="bar-anim" x="104" y="231" width="32" height="8" rx="4" fill="#FF4DA6"/>
+  <text x="392" y="240" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">32</text>
 
   <!-- RIGHT: Codeforces -->
-  <text x="456" y="46" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700">Codeforces</text>
-  <text x="456" y="66" fill="#8B949E" font-family="Fira Code, monospace" font-size="13">@tripathishivam1411</text>
+  <text x="462" y="46" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="800">Codeforces</text>
+  <text x="462" y="66" fill="#7C4DFF" font-family="Fira Code, monospace" font-size="12.5">@tripathishivam1411</text>
 
-  <text x="456" y="122" fill="url(#textGrad)" font-family="Segoe UI, Ubuntu, sans-serif" font-size="48" font-weight="800">Unrated</text>
-  <text x="456" y="144" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">current rating · Unrated</text>
+  <text x="462" y="124" fill="url(#textGrad)" font-family="Segoe UI, Ubuntu, sans-serif" font-size="48" font-weight="800">Unrated</text>
+  <text x="462" y="146" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">current rating · Unrated</text>
 
-  <!-- Rating Bar -->
-  <rect x="456" y="173" width="340" height="8" rx="4" fill="#21262D"/>
-  <rect x="456" y="173" width="0" height="8" rx="4" fill="url(#accent)"/>
-  <text x="456" y="198" fill="#8B949E" font-family="Fira Code, monospace" font-size="11">0</text>
-  <text x="768" y="198" fill="#8B949E" font-family="Fira Code, monospace" font-size="11">3000</text>
+  <!-- Rating Gauge -->
+  <rect x="462" y="176" width="344" height="9" rx="4.5" fill="#21262D"/>
+  <rect class="bar-anim" x="462" y="176" width="0" height="9" rx="4.5" fill="url(#accent)"/>
+  <circle cx="462" cy="180.5" r="5.5" fill="#FFFFFF" stroke="#00E5FF" stroke-width="2"/>
+  <text x="462" y="201" fill="#8B949E" font-family="Fira Code, monospace" font-size="11">0</text>
+  <text x="634" y="201" fill="#6E7681" font-family="Fira Code, monospace" font-size="11" text-anchor="middle">1500</text>
+  <text x="806" y="201" fill="#8B949E" font-family="Fira Code, monospace" font-size="11" text-anchor="end">3000</text>
 
-  <text x="456" y="226" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Peak — · —</text>
-  <text x="706" y="242" fill="#6E7681" font-family="Fira Code, monospace" font-size="11">updated 2026-12-25</text>
+  <!-- Peak Pill -->
+  <rect x="462" y="212" width="344" height="32" rx="8" fill="#161B22" fill-opacity="0.9" stroke="#30363D"/>
+  <text x="476" y="232" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Peak Rating:</text>
+  <text x="556" y="232" fill="#FF4DA6" font-family="Fira Code, monospace" font-size="12.5" font-weight="700">—</text>
+  <text x="792" y="232" fill="#C9D1D9" font-family="Fira Code, monospace" font-size="12" text-anchor="end">—</text>
+
+  <text x="806" y="262" fill="#6E7681" font-family="Fira Code, monospace" font-size="10.5" text-anchor="end">updated 2026-12-25</text>
 </svg>
