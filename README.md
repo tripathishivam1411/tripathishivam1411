@@ -213,18 +213,19 @@ flowchart LR
 
 ## 🧠 Coding Profiles
 
-<p align="center">
-  <a href="https://codeforces.com/profile/tripathishivam1411">
-    <img height="180" src="https://codeforces-readme-stats.vercel.app/api/card?username=tripathishivam1411&theme=github_dark&show_icons=true&force_username=true" alt="Codeforces Stats" />
- <a href="https://www.geeksforgeeks.org/profile/tripathishivam9">
-    <img height="180" src="https://gfgstatscard.vercel.app/tripathishivam9" alt="GeeksforGeeks Stats" />
-  </a>
+## 🧠 Coding Profiles
+
 <p align="center">
   <a href="https://leetcode.com/u/shiv_am395/">
     <img width="650" src="https://leetcard.jacoblin.cool/shiv_am395?theme=dark&font=Fira_Code&ext=heatmap&border=1&radius=12" alt="LeetCode Stats" />
   </a>
 </p>
 
+<p align="center">
+  <a href="https://www.geeksforgeeks.org/profile/tripathishivam9">
+    <img width="650" src="https://gfgstatscard.vercel.app/tripathishivam9" alt="GeeksforGeeks Stats" />
+  </a>
+</p>
 ### ⏱️ Weekly Coding Activity <sub>(via WakaTime)</sub>
 
 <!--START_SECTION:waka-->
