@@ -167,6 +167,10 @@ flowchart LR
 </p>
 
 <p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tripathishivam1411&theme=tokyonight" alt="Activity Graph" />
+</p>
+
+<p align="center">
   <img width="100%" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=tripathishivam1411&theme=custom&colors=0d1117,2e2a5e,5a3fc0,7c4dff,00e5ff&bg=0d1117&border=7c4dff&accent=00e5ff&stats=true" alt="3D Isometric Contributions" />
 </p>
 
