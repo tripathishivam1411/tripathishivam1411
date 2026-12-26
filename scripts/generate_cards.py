@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 
 GITHUB_USER = "tripathishivam1411"
 LEETCODE_USER = "shiv_am395"
-CODEFORCES_USER = "tripathishivam1411"
+CODEFORCES_USER = "shivam395"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 
