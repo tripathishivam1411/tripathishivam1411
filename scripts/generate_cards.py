@@ -40,7 +40,7 @@ def fetch_github(username):
             default=None,
         )
         top_repo_name = top_repo.get("name", "—") if top_repo else "—"
-        top_repo_stars = top_repo.get("stargazers_count", 0) if top_repo else 0
+        top_repo_stars = top_repo.get("stargazers_count", 0) if top_repo else None
 
         langs = Counter(r.get("language") for r in own_repos if r.get("language"))
         total_lang_repos = sum(langs.values()) or 1
@@ -50,8 +50,8 @@ def fetch_github(username):
         ]
 
         return {
-            "public_repos": user.get("public_repos", 0),
-            "followers": user.get("followers", 0),
+            "public_repos": user.get("public_repos"),
+            "followers": user.get("followers"),
             "stars": total_stars,
             "forks": total_forks,
             "top_langs": top_langs,
@@ -60,13 +60,13 @@ def fetch_github(username):
         }
     except Exception:
         return {
-            "public_repos": 0,
-            "followers": 0,
-            "stars": 0,
-            "forks": 0,
+            "public_repos": None,
+            "followers": None,
+            "stars": None,
+            "forks": None,
             "top_langs": [],
             "top_repo_name": "—",
-            "top_repo_stars": 0,
+            "top_repo_stars": None,
         }
 
 
@@ -108,7 +108,7 @@ def fetch_leetcode(username):
                 "ranking": ranking,
             }
     except Exception:
-        return {"total": 0, "easy": 0, "medium": 0, "hard": 0, "ranking": None}
+        return {"total": None, "easy": None, "medium": None, "hard": None, "ranking": None}
 
 
 def fetch_codeforces(username):
@@ -184,6 +184,11 @@ def generate_github_svg(gh):
     segments_svg = "\n".join(segments)
     legend_svg = "\n".join(legend_items)
     safe_top_repo = html.escape(gh["top_repo_name"][:22])
+    public_repos = format_num(gh["public_repos"])
+    stars = format_num(gh["stars"])
+    followers = format_num(gh["followers"])
+    forks = format_num(gh["forks"])
+    top_repo_stars = format_num(gh["top_repo_stars"])
 
     return f"""<svg width="840" height="275" viewBox="0 0 840 275" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
@@ -255,28 +260,28 @@ def generate_github_svg(gh):
 
   <!-- Tile 1: Public Repos -->
   <rect x="32" y="88" width="174" height="72" rx="10" fill="#161B22" fill-opacity="0.88" stroke="#30363D"/>
-  <text x="48" y="124" fill="#00E5FF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{gh["public_repos"]}</text>
+  <text x="48" y="124" fill="#00E5FF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{public_repos}</text>
   <text x="48" y="146" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600">Public Repos</text>
   <rect x="174" y="102" width="18" height="18" rx="4" fill="#00E5FF" fill-opacity="0.14"/>
   <circle cx="183" cy="111" r="3.5" fill="#00E5FF"/>
 
   <!-- Tile 2: Total Stars -->
   <rect x="220" y="88" width="174" height="72" rx="10" fill="#161B22" fill-opacity="0.88" stroke="#30363D"/>
-  <text x="236" y="124" fill="#7C4DFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{gh["stars"]}</text>
+  <text x="236" y="124" fill="#7C4DFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{stars}</text>
   <text x="236" y="146" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600">Total Stars</text>
   <rect x="362" y="102" width="18" height="18" rx="4" fill="#7C4DFF" fill-opacity="0.18"/>
   <circle cx="371" cy="111" r="3.5" fill="#7C4DFF"/>
 
   <!-- Tile 3: Followers -->
   <rect x="32" y="172" width="174" height="72" rx="10" fill="#161B22" fill-opacity="0.88" stroke="#30363D"/>
-  <text x="48" y="208" fill="#FF4DA6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{gh["followers"]}</text>
+  <text x="48" y="208" fill="#FF4DA6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{followers}</text>
   <text x="48" y="230" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600">Followers</text>
   <rect x="174" y="186" width="18" height="18" rx="4" fill="#FF4DA6" fill-opacity="0.16"/>
   <circle cx="183" cy="195" r="3.5" fill="#FF4DA6"/>
 
   <!-- Tile 4: Total Forks -->
   <rect x="220" y="172" width="174" height="72" rx="10" fill="#161B22" fill-opacity="0.88" stroke="#30363D"/>
-  <text x="236" y="208" fill="#E6EDF3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{gh["forks"]}</text>
+  <text x="236" y="208" fill="#E6EDF3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{forks}</text>
   <text x="236" y="230" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600">Total Forks</text>
   <rect x="362" y="186" width="18" height="18" rx="4" fill="#E6EDF3" fill-opacity="0.12"/>
   <circle cx="371" cy="195" r="3.5" fill="#E6EDF3"/>
@@ -299,7 +304,7 @@ def generate_github_svg(gh):
   <rect x="462" y="210" width="344" height="34" rx="8" fill="#161B22" fill-opacity="0.9" stroke="#30363D"/>
   <text x="476" y="231" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Top Repo:</text>
   <text x="540" y="231" fill="#00E5FF" font-family="Fira Code, monospace" font-size="12" font-weight="600">{safe_top_repo}</text>
-  <text x="792" y="231" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12" text-anchor="end">★ {gh["top_repo_stars"]}</text>
+  <text x="792" y="231" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12" text-anchor="end">★ {top_repo_stars}</text>
 
   <text x="806" y="262" fill="#6E7681" font-family="Fira Code, monospace" font-size="10.5" text-anchor="end">updated {today}</text>
 </svg>
@@ -309,8 +314,10 @@ def generate_github_svg(gh):
 def generate_coding_svg(lc, cf):
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    total = lc["total"]
-    easy, medium, hard = lc["easy"], lc["medium"], lc["hard"]
+    total = lc["total"] or 0
+    easy, medium, hard = (lc["easy"] or 0), (lc["medium"] or 0), (lc["hard"] or 0)
+    total_text = format_num(lc["total"])
+    easy_text, medium_text, hard_text = (format_num(lc["easy"]), format_num(lc["medium"]), format_num(lc["hard"]))
     denom = max(easy + medium + hard, 1)
 
     # Donut ring math (r = 38, circumference ≈ 238.76)
@@ -415,7 +422,7 @@ def generate_coding_svg(lc, cf):
   <text x="326" y="40" fill="#C9D1D9" font-family="Fira Code, monospace" font-size="11" text-anchor="middle">{lc_rank_text}</text>
 
   <!-- Big Total + Donut Chart -->
-  <text x="32" y="124" fill="url(#textGrad)" font-family="Segoe UI, Ubuntu, sans-serif" font-size="48" font-weight="800">{total}</text>
+  <text x="32" y="124" fill="url(#textGrad)" font-family="Segoe UI, Ubuntu, sans-serif" font-size="48" font-weight="800">{total_text}</text>
   <text x="32" y="146" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">problems solved</text>
 
   <!-- Donut Ring -->
@@ -431,19 +438,19 @@ def generate_coding_svg(lc, cf):
   <text x="32" y="188" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Easy</text>
   <rect x="104" y="179" width="210" height="8" rx="4" fill="#21262D"/>
   <rect class="bar-anim" x="104" y="179" width="{easy_w}" height="8" rx="4" fill="#00E5FF"/>
-  <text x="392" y="188" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">{easy}</text>
+  <text x="392" y="188" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">{easy_text}</text>
 
   <!-- Medium -->
   <text x="32" y="214" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Medium</text>
   <rect x="104" y="205" width="210" height="8" rx="4" fill="#21262D"/>
   <rect class="bar-anim" x="104" y="205" width="{med_w}" height="8" rx="4" fill="#7C4DFF"/>
-  <text x="392" y="214" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">{medium}</text>
+  <text x="392" y="214" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">{medium_text}</text>
 
   <!-- Hard -->
   <text x="32" y="240" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Hard</text>
   <rect x="104" y="231" width="210" height="8" rx="4" fill="#21262D"/>
   <rect class="bar-anim" x="104" y="231" width="{hard_w}" height="8" rx="4" fill="#FF4DA6"/>
-  <text x="392" y="240" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">{hard}</text>
+  <text x="392" y="240" fill="#E6EDF3" font-family="Fira Code, monospace" font-size="12.5" text-anchor="end">{hard_text}</text>
 
   <!-- RIGHT: Codeforces -->
   <text x="462" y="46" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="800">Codeforces</text>

@@ -1,7 +1,7 @@
-
 <!-- Palette: Cyan #00E5FF • Violet #7C4DFF • Pink #FF4DA6 • Canvas #0D1117 • Border #30363D -->
+<a id="top"></a>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=240&section=header&text=Shivam%20Tripathi&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%2B%20Cloud%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=240&section=header&text=Shivam%20Tripathi&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%2B%20Cloud%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" alt="Shivam Tripathi — Full Stack Developer" />
 </p>
 
 <p align="center">
@@ -14,28 +14,29 @@
   <img src="https://komarev.com/ghpvc/?username=tripathishivam1411&label=Profile%20Views&color=7C4DFF&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/tripathishivam1411?style=for-the-badge&logo=github&color=00E5FF&labelColor=0D1117" alt="Followers" />
   <img src="https://img.shields.io/github/stars/tripathishivam1411?style=for-the-badge&logo=github&color=FF4DA6&labelColor=0D1117" alt="Stars" />
-  <img src="https://img.shields.io/github/commit-activity/y/tripathishivam1411?style=for-the-badge&logo=git&color=7C4DFF&labelColor=0D1117&label=Commits" alt="Commits" />
+  <img src="https://img.shields.io/github/last-commit/tripathishivam1411/tripathishivam1411?style=for-the-badge&logo=git&color=7C4DFF&labelColor=0D1117&label=Last%20Commit" alt="Last commit" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shivam-tripathi-442096308/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF&color=0D1117&labelColor=0D1117" /></a>
-  <a href="https://shivamtripathi-m9v8.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
-  <a href="https://github.com/tripathishivam1411"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=0D1117" /></a>
-  <a href="https://codeforces.com/profile/tripathishivam1411"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=7C4DFF&color=0D1117&labelColor=0D1117" /></a>
-  <a href="https://leetcode.com/u/shiv_am395/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
+  <a href="https://www.linkedin.com/in/shivam-tripathi-442096308/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF&color=0D1117&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="https://shivamtripathi-m9v8.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://github.com/tripathishivam1411"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=0D1117" alt="GitHub" /></a>
+  <a href="https://codeforces.com/profile/shivam395"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=7C4DFF&color=0D1117&labelColor=0D1117" alt="Codeforces" /></a>
+  <a href="https://leetcode.com/u/shiv_am395/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" alt="LeetCode" /></a>
 </p>
 
 <p align="center">
-  <a href="#-about-me"><b>About</b></a> &nbsp;•&nbsp;
-  <a href="#%EF%B8%8F-tech-stack"><b>Tech Stack</b></a> &nbsp;•&nbsp;
-  <a href="#-featured-projects"><b>Projects</b></a> &nbsp;•&nbsp;
-  <a href="#-github-stats"><b>Stats</b></a> &nbsp;•&nbsp;
-  <a href="#-coding-profiles"><b>Coding Profiles</b></a> &nbsp;•&nbsp;
-  <a href="#-lets-connect"><b>Contact</b></a>
+  <a href="#about-me"><b>About</b></a> &nbsp;•&nbsp;
+  <a href="#tech-stack"><b>Tech Stack</b></a> &nbsp;•&nbsp;
+  <a href="#featured-projects"><b>Projects</b></a> &nbsp;•&nbsp;
+  <a href="#github-stats"><b>Stats</b></a> &nbsp;•&nbsp;
+  <a href="#coding-profiles"><b>Coding Profiles</b></a> &nbsp;•&nbsp;
+  <a href="#lets-connect"><b>Contact</b></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" alt="" />
 
+<a id="about-me"></a>
 ## 🔥 About Me
 
 <p align="center">
@@ -66,54 +67,50 @@ const shivam = {
 
 </td>
 <td width="42%" align="center" valign="middle">
-<img src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="280" />
+<img src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="280" alt="Animated developer illustration" />
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" alt="" />
 
+<a id="tech-stack"></a>
 ## 🛠️ Tech Stack
 
 <table align="center">
 <tr>
 <td align="center" width="150"><b>🧠 Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=cpp,c,java,py,js,ts&perline=6&theme=dark" /></td>
+<td><img src="https://skillicons.dev/icons?i=cpp,c,java,py,js,ts&perline=6&theme=dark" alt="C++, C, Java, Python, JavaScript, and TypeScript" /></td>
 </tr>
 <tr>
 <td align="center"><b>🌐 Full Stack</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,graphql,tailwind,html,css&perline=8&theme=dark" /></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,graphql,tailwind,html,css&perline=8&theme=dark" alt="React, Next.js, Node.js, Express, GraphQL, Tailwind CSS, HTML, and CSS" /></td>
 </tr>
 <tr>
 <td align="center"><b>🗄️ Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&perline=4&theme=dark" /></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&perline=4&theme=dark" alt="MongoDB, MySQL, PostgreSQL, and SQLite" /></td>
 </tr>
 <tr>
 <td align="center"><b>☁️ Cloud & DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws,docker,git,github,gitlab,linux,vscode&perline=7&theme=dark" /></td>
+<td><img src="https://skillicons.dev/icons?i=aws,docker,git,github,gitlab,linux,vscode&perline=7&theme=dark" alt="AWS, Docker, Git, GitHub, GitLab, Linux, and VS Code" /></td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" alt="" />
 
+<a id="featured-projects"></a>
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/tripathishivam1411/repoprompt">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=repoprompt&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
-  </a>
-  <a href="https://github.com/tripathishivam1411/PropEasy">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=PropEasy&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/tripathishivam1411/PORTFOLIO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=PORTFOLIO&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
-  </a>
-  <a href="https://github.com/tripathishivam1411/DSA_TRACKER">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tripathishivam1411&repo=DSA_TRACKER&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&border_color=30363D&border_radius=12" />
-  </a>
-</p>
+<table align="center">
+<tr>
+<td><a href="https://github.com/tripathishivam1411/repoprompt"><img src="./assets/repoprompt-card.svg" width="100%" alt="repoprompt project card" /></a></td>
+<td><a href="https://github.com/tripathishivam1411/PropEasy"><img src="./assets/propeasy-card.svg" width="100%" alt="PropEasy project card" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/tripathishivam1411/PORTFOLIO"><img src="./assets/portfolio-card.svg" width="100%" alt="PORTFOLIO project card" /></a></td>
+<td><a href="https://github.com/tripathishivam1411/DSA_TRACKER"><img src="./assets/dsa-tracker-card.svg" width="100%" alt="DSA_TRACKER project card" /></a></td>
+</tr>
+</table>
 
 | 🔥 Project | 📝 What it is | 🧰 Stack | 🔗 Links |
 |---|---|---|---|
@@ -149,51 +146,28 @@ flowchart LR
   <sub><b>🔵 Done</b> &nbsp;•&nbsp; <b>🟣 In progress</b> &nbsp;•&nbsp; <b>🩷 Up next</b></sub>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" alt="" />
 
+<a id="github-stats"></a>
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tripathishivam1411&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9&ring_color=FF4DA6&border_color=30363D&border_radius=12" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tripathishivam1411&layout=compact&langs_count=8&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&border_color=30363D&border_radius=12" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img height="170" src="https://streak-stats.demolab.com?user=tripathishivam1411&background=0D1117&stroke=30363D&ring=7C4DFF&fire=FF4DA6&currStreakNum=00E5FF&currStreakLabel=B388FF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tripathishivam1411&bg_color=0D1117&color=C9D1D9&line=7C4DFF&point=00E5FF&area=true&area_color=7C4DFF&hide_border=true" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tripathishivam1411&theme=tokyonight" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=tripathishivam1411&theme=custom&colors=0d1117,2e2a5e,5a3fc0,7c4dff,00e5ff&bg=0d1117&border=7c4dff&accent=00e5ff&stats=true" alt="3D Isometric Contributions" />
 </p>
 
 <details open>
 <summary><b>📈 More stats</b></summary>
 <br>
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tripathishivam1411&theme=tokyonight" alt="Profile Details" />
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tripathishivam1411&theme=tokyonight" alt="Repos Per Language" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tripathishivam1411&theme=tokyonight" alt="Most Commit Language" />
-</p>
+<p>For current repository and language details, see the live dashboard below or my <a href="https://github.com/tripathishivam1411">GitHub profile</a>.</p>
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" alt="" />
 
 ## 📡 Live Dev Dashboard
 
-<!-- Ye cards .github/workflows/cards.yml se har 6 ghante me real data ke saath regenerate hote hain -->
+<!-- These cards are regenerated with live data every six hours by .github/workflows/cards.yml. -->
 <p align="center">
   <img src="./assets/github-card.svg" width="100%" alt="GitHub Overview" />
 </p>
@@ -201,17 +175,15 @@ flowchart LR
   <img src="./assets/coding-card.svg" width="100%" alt="LeetCode and Codeforces Stats" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" alt="" />
 
 ## 🔀 Open Source Contributions
 
-<p align="center">
-  <img width="100%" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=tripathishivam1411&theme=dark&limit=6" alt="My PR Stats" />
-</p>
+<p>See my latest pull requests on <a href="https://github.com/tripathishivam1411?tab=pulls">GitHub</a>.</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" alt="" />
 
-
+<a id="coding-profiles"></a>
 ## 🧠 Coding Profiles
 
 <p align="center">
@@ -225,28 +197,23 @@ flowchart LR
     <img width="650" src="https://gfgstatscard.vercel.app/tripathishivam9" alt="GeeksforGeeks Stats" />
   </a>
 </p>
-### ⏱️ Weekly Coding Activity <sub>(via WakaTime)</sub>
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
 
 ## 🐍 Contribution Snake
 
-<!-- Snake tab dikhega jab .github/workflows/snake.yml ek baar run ho jaye -->
+<!-- This image is generated by .github/workflows/snake.yml and published to the output branch. -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/tripathishivam1411/tripathishivam1411/output/snake-fire.svg" alt="Contribution Snake" width="100%" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" alt="" />
 
+<a id="lets-connect"></a>
 ## 📬 Let's Connect
 
 <p align="center">
   <b>Open to collaborations, open-source work & interesting products.</b><br><br>
-  <a href="https://shivamtripathi-m9v8.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=vercel&logoColor=0D1117" /></a>
-  <a href="https://www.linkedin.com/in/shivam-tripathi-442096308/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-7C4DFF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://shivamtripathi-m9v8.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=vercel&logoColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shivam-tripathi-442096308/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-7C4DFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
 
 <p align="center">
@@ -254,5 +221,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=120&section=footer" width="100%" alt="" />
 </p>
