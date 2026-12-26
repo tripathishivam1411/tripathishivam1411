@@ -39,7 +39,7 @@
 ## 🔥 About Me
 
 <p align="center">
-  <img src="https://terminal-identity-opal.vercel.app/api?name=Shivam+Tripathi&username=tripathishivam1411" width="100%" alt="Terminal Identity Card" />
+ <img src="https://terminal-identity-opal.vercel.app/api?name=Shivam+Tripathi&username=tripathishivam1411&role=Full%20Stack%20Engineer&v=2" width="100%" alt="Terminal Identity Card" />
 </p>
 
 <table align="center">
