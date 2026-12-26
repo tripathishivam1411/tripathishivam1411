@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" role="img" aria-labelledby="title desc">
+  <title id="title">AI Course Recommender project</title><desc id="desc">AI-powered course recommendation project.</desc>
+  <rect width="420" height="170" rx="14" fill="#0D1117" stroke="#00E5FF"/>
+  <text x="24" y="42" fill="#00E5FF" font-family="Segoe UI, sans-serif" font-size="23" font-weight="700">AI Course Recommender</text>
+  <text x="24" y="75" fill="#C9D1D9" font-family="Segoe UI, sans-serif" font-size="14">Personalized course recommendations</text>
+  <text x="24" y="105" fill="#8B949E" font-family="Fira Code, monospace" font-size="13">Python · HTML · CSS</text>
+  <text x="350" y="140" fill="#00E5FF" font-family="Segoe UI, sans-serif" font-size="14" text-anchor="end">View project →</text>
+</svg>

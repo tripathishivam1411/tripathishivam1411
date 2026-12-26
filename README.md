@@ -103,8 +103,8 @@ const shivam = {
 
 <table align="center">
 <tr>
-<td><a href="https://github.com/tripathishivam1411/repoprompt"><img src="./assets/repoprompt-card.svg" width="100%" alt="repoprompt project card" /></a></td>
-<td><a href="https://github.com/tripathishivam1411/PropEasy"><img src="./assets/propeasy-card.svg" width="100%" alt="PropEasy project card" /></a></td>
+<td><a href="https://github.com/tripathishivam1411/ai-course-recommender"><img src="./assets/ai-course-recommender-card.svg" width="100%" alt="AI Course Recommender project card" /></a></td>
+<td><a href="https://github.com/tripathishivam1411/loan-application-system"><img src="./assets/loan-application-system-card.svg" width="100%" alt="Loan Application System project card" /></a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tripathishivam1411/PORTFOLIO"><img src="./assets/portfolio-card.svg" width="100%" alt="PORTFOLIO project card" /></a></td>
@@ -114,6 +114,8 @@ const shivam = {
 
 | 🔥 Project | 📝 What it is | 🧰 Stack | 🔗 Links |
 |---|---|---|---|
+| **ai-course-recommender** | AI-powered course recommendation project | `Python` `HTML` `CSS` | [Code](https://github.com/tripathishivam1411/ai-course-recommender) |
+| **loan-application-system** | Frontend loan application system | `TypeScript` | [Code](https://github.com/tripathishivam1411/loan-application-system) |
 | **repoprompt** | Converts a folder or GitHub repo into `.txt` or `.md` files | `JavaScript` | [Code](https://github.com/tripathishivam1411/repoprompt) |
 | **PropEasy** | Real estate / property web application | `JavaScript` | [Code](https://github.com/tripathishivam1411/PropEasy) |
 | **PORTFOLIO** | Responsive VS Code-inspired developer portfolio | `HTML` `CSS` `JS` | [Code](https://github.com/tripathishivam1411/PORTFOLIO) • [🌐 Live](https://shivamtripathi-m9v8.vercel.app/) |
