@@ -211,7 +211,6 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
 
-## 🧠 Coding Profiles
 
 ## 🧠 Coding Profiles
 
